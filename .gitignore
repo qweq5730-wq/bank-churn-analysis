@@ -1,0 +1,11 @@
+# Данные скачиваются отдельно, см. data/README.md
+data/*.csv
+data/*.db
+data/*.zip
+
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.env

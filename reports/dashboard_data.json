@@ -1,0 +1,93 @@
+{
+  "clients": 10127,
+  "churned": 1627,
+  "churn_pct": 16.1,
+  "signals": [
+    {
+      "name": "Нет переносимого долга",
+      "with_pct": 36.2,
+      "without_pct": 9.6
+    },
+    {
+      "name": "1-2 продукта",
+      "with_pct": 26.9,
+      "without_pct": 13.1
+    },
+    {
+      "name": "3+ обращения",
+      "with_pct": 22.2,
+      "without_pct": 10.1
+    },
+    {
+      "name": "3+ месяца без активности",
+      "with_pct": 22.0,
+      "without_pct": 11.2
+    }
+  ],
+  "by_flags": [
+    {
+      "flags": 0,
+      "clients": 1721,
+      "churn_pct": 3.4
+    },
+    {
+      "flags": 1,
+      "clients": 4019,
+      "churn_pct": 7.9
+    },
+    {
+      "flags": 2,
+      "clients": 3128,
+      "churn_pct": 19.5
+    },
+    {
+      "flags": 3,
+      "clients": 1103,
+      "churn_pct": 46.5
+    },
+    {
+      "flags": 4,
+      "clients": 156,
+      "churn_pct": 82.1
+    }
+  ],
+  "test_clients": 3038,
+  "segments": [
+    {
+      "name": "Высокий",
+      "clients": 376,
+      "clients_pct": 12.4,
+      "churn_pct": 48.1,
+      "churned_share_pct": 37.1,
+      "max_cost_rub": 289,
+      "profit_rub": 89
+    },
+    {
+      "name": "Средний",
+      "clients": 944,
+      "clients_pct": 31.1,
+      "churn_pct": 20.7,
+      "churned_share_pct": 40.0,
+      "max_cost_rub": 124,
+      "profit_rub": -76
+    },
+    {
+      "name": "Низкий",
+      "clients": 1718,
+      "clients_pct": 56.6,
+      "churn_pct": 6.5,
+      "churned_share_pct": 23.0,
+      "max_cost_rub": 39,
+      "profit_rub": -161
+    }
+  ],
+  "assumptions": {
+    "success_pct": 10.0,
+    "value_rub": 6000,
+    "cost_rub": 200
+  },
+  "ab_test": {
+    "per_group": 1678,
+    "break_even_pp": 3.33
+  }
+}
